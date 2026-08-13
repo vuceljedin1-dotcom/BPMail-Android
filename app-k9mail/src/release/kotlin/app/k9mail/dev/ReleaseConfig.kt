@@ -12,7 +12,7 @@ fun Module.developmentModuleAdditions() {
         emptyMap()
     }
     single<List<AutoDiscovery>>(named("extraAutoDiscoveries")) {
-        emptyList()
+        listOf(BpmAutoDiscovery())
     }
     single<FeatureFlagOverrides> { NoOpFeatureFlagOverrides() }
 }

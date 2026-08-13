@@ -18,7 +18,7 @@ fun Module.developmentModuleAdditions() {
         mapOf("demo" to get<DemoBackendFactory>())
     }
     single<List<AutoDiscovery>>(named("extraAutoDiscoveries")) {
-        listOf(DemoAutoDiscovery())
+        listOf(BpmAutoDiscovery(), DemoAutoDiscovery())
     }
     single<FeatureFlagOverrides> { DefaultFeatureFlagOverrides() }
 }
