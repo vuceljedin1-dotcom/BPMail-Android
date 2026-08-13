@@ -1,0 +1,85 @@
+name: BPMail Android Build
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "app-k9mail/**"
+      - "app-common/**"
+      - "backend/**"
+      - "core/**"
+      - "feature/**"
+      - "legacy/**"
+      - "mail/**"
+      - "library/**"
+      - "components/**"
+      - "build-plugin/**"
+      - "config/**"
+      - "gradle/**"
+      - "*.gradle.kts"
+      - "gradle.properties"
+      - ".java-version"
+      - ".github/workflows/bpmail-build.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bpmail-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-debug-apk:
+    name: Build BPMail debug APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Checkout BPMail
+        uses: actions/checkout@v4
+
+      - name: Configure Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: gradle
+
+      - name: Configure Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Make Gradle wrapper executable
+        run: chmod +x gradlew
+
+      - name: Verify Gradle environment
+        run: ./gradlew --version
+
+      - name: Build FOSS debug APK
+        run: |
+          ./gradlew \
+            :app-k9mail:assembleFossDebug \
+            --stacktrace \
+            --no-daemon \
+            -Pci=true
+
+      - name: Generate APK checksums
+        run: |
+          find app-k9mail/build/outputs/apk \
+            -type f \
+            -name "*.apk" \
+            -print0 |
+          while IFS= read -r -d '' apk; do
+            sha256sum "$apk" > "$apk.sha256"
+          done
+
+      - name: Upload BPMail APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: BPMail-baseline-debug
+          path: |
+            app-k9mail/build/outputs/apk/**/*.apk
+            app-k9mail/build/outputs/apk/**/*.sha256
+          if-no-files-found: error
+          retention-days: 14
