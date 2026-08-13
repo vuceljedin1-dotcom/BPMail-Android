@@ -118,7 +118,7 @@ private fun WelcomeLogo(
                 .size(circleSize.dp),
         ) {
             Image(
-                painter = painterResource(R.drawable.ic_bpmail_welcome),
+                painter = painterResource(R.drawable.onboarding_welcome_bpmail_logo),
                 contentDescription = null,
                 modifier = Modifier
                     .size(logoSize.dp)
