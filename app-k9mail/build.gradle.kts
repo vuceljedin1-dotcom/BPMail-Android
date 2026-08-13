@@ -9,6 +9,8 @@ val testCoverageEnabled = providers
     .gradleProperty("testCoverageEnabled")
     .isPresent
 
+val bpmailKeystorePath = System.getenv("BPMAIL_KEYSTORE_PATH")
+
 android {
     namespace = "com.fsck.k9"
 
@@ -16,9 +18,8 @@ android {
         applicationId = "ba.bpm.bpmail"
         testApplicationId = "ba.bpm.bpmail.tests"
 
-        versionCode = 39004
-        versionName = "24.0"
-        versionNameSuffix = "a1"
+        versionCode = 3
+        versionName = "0.3.0"
 
         buildConfigField("String", "CLIENT_INFO_APP_NAME", "\"BPMail\"")
     }
@@ -83,7 +84,20 @@ android {
     }
 
     signingConfigs {
-        createSigningConfig(project, SigningType.K9_RELEASE, isUpload = false)
+        if (!bpmailKeystorePath.isNullOrBlank()) {
+            create("bpmailRelease") {
+                storeFile = project.file(bpmailKeystorePath)
+                storePassword = requireNotNull(
+                    System.getenv("BPMAIL_KEYSTORE_PASSWORD"),
+                )
+                keyAlias = requireNotNull(
+                    System.getenv("BPMAIL_KEY_ALIAS"),
+                )
+                keyPassword = requireNotNull(
+                    System.getenv("BPMAIL_KEY_PASSWORD"),
+                )
+            }
+        }
     }
 
     buildTypes {
@@ -91,7 +105,9 @@ android {
             .map(String::toBoolean)
             .orElse(false)
         release {
-            signingConfig = signingConfigs.getByType(SigningType.K9_RELEASE)
+            if (!bpmailKeystorePath.isNullOrBlank()) {
+                signingConfig = signingConfigs.getByName("bpmailRelease")
+            }
 
             isMinifyEnabled = !isCI.get()
             isShrinkResources = !isCI.get()
