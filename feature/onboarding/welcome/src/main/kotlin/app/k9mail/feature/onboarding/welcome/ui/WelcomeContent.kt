@@ -118,7 +118,7 @@ private fun WelcomeLogo(
                 .size(circleSize.dp),
         ) {
             Image(
-                painter = painterResource(BoltTheme.images.logo),
+                painter = painterResource(R.drawable.ic_bpmail_welcome),
                 contentDescription = null,
                 modifier = Modifier
                     .size(logoSize.dp)
@@ -226,17 +226,7 @@ private fun WelcomeFooter(
             onClick = onStartClick,
             modifier = Modifier.testTag("onboarding_welcome_start_button"),
         )
-        ButtonText(
-            text = stringResource(id = R.string.onboarding_welcome_import_button),
-            onClick = onImportClick,
-        )
 
-        TextBodySmall(
-            text = stringResource(R.string.onboarding_welcome_developed_by),
-            modifier = Modifier
-                .padding(top = BoltTheme.spacings.quadruple)
-                .padding(horizontal = BoltTheme.spacings.double),
-        )
     }
 }
 
