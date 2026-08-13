@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bpmail_black">#000000</color>
+    <color name="bpmail_neon_green">#8CFF00</color>
+    <color name="bpmail_white">#FFFFFF</color>
+    <color name="bpmail_dark_surface">#080B08</color>
+</resources>

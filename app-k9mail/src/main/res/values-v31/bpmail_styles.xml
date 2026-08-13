@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.BPMail.Startup" parent="Theme.K9.Startup">
+        <item name="android:windowSplashScreenBackground">@color/bpmail_black</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_bpmail</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/bpmail_black</item>
+        <item name="android:statusBarColor">@color/bpmail_black</item>
+        <item name="android:navigationBarColor">@color/bpmail_black</item>
+    </style>
+
+</resources>
