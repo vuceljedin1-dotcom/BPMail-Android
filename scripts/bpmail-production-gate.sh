@@ -131,12 +131,23 @@ fi
 pass "No obvious hardcoded BPM secrets"
 
 # BPM code must not add telemetry/tracking
-if git diff bpmail-v0.5-theme \
-    | grep '^+' \
+#
+# Skenira se samo stvarni product/build diff.
+# docs/ i scripts/ se isključuju da gate ne detektuje
+# nazive analytics biblioteka iz vlastitog regexa.
+TRACKING_HITS="$(
+    git diff bpmail-v0.5-theme -- \
+        . \
+        ':(exclude)docs/**' \
+        ':(exclude)scripts/**' \
+    | grep '^+[^+]' \
     | grep -Ei \
-      'firebase.analytics|google.analytics|segment|mixpanel|amplitude|facebook.*sdk|advertisingId' \
-    >/dev/null
-then
+      'firebase[._-]?analytics|google[._-]?analytics|mixpanel|amplitude|facebook.*sdk|advertising[_-]?id|segment\.(track|identify)|sentry\.init|datadog' \
+    || true
+)"
+
+if [ -n "$TRACKING_HITS" ]; then
+    echo "$TRACKING_HITS"
     fail "Analytics/tracking dependency ili kod pronađen."
 fi
 
