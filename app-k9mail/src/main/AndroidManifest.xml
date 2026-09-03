@@ -10,7 +10,7 @@
         android:icon="@drawable/ic_launcher_bpmail"
         android:label="@string/app_name"
         android:theme="@style/Theme.BPMail.Startup"
-        tools:replace="android:theme,android:allowBackup,android:fullBackupContent"
+        tools:replace="android:theme,android:allowBackup,android:fullBackupContent,android:networkSecurityConfig,android:usesCleartextTraffic"
 
         android:allowBackup="false"
 
