@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+        BPMail production policy:
+        cleartext application traffic is not permitted.
+
+        Trust-anchor behavior remains Android platform default.
+        Mail-account provisioning separately requires TLS.
+    -->
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

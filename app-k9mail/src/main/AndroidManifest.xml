@@ -15,7 +15,8 @@
         android:allowBackup="false"
 
         android:fullBackupContent="false"
-    >
+        android:usesCleartextTraffic="false"
+        android:networkSecurityConfig="@xml/bpmail_network_security_config">
 
         <activity
             android:name="com.fsck.k9.ui.settings.account.OpenPgpAppSelectDialog"
