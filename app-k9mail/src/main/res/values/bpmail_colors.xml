@@ -1,7 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <!-- ==================================================
+         BPMail Core Identity
+         ================================================== -->
+
     <color name="bpmail_black">#000000</color>
-    <color name="bpmail_neon_green">#8CFF00</color>
     <color name="bpmail_white">#FFFFFF</color>
-    <color name="bpmail_dark_surface">#080B08</color>
+
+    <!-- BPM neon -->
+    <color name="bpmail_neon_green">#8CFF00</color>
+    <color name="bpmail_neon_green_pressed">#70D000</color>
+    <color name="bpmail_neon_green_dark">#294A00</color>
+    <color name="bpmail_neon_green_container">#1C3400</color>
+    <color name="bpmail_neon_green_translucent">#338CFF00</color>
+
+    <!-- Black surface hierarchy -->
+    <color name="bpmail_surface_0">#000000</color>
+    <color name="bpmail_surface_1">#080B08</color>
+    <color name="bpmail_surface_2">#0D120D</color>
+    <color name="bpmail_surface_3">#111611</color>
+    <color name="bpmail_surface_4">#182018</color>
+
+    <!-- Typography -->
+    <color name="bpmail_text_primary">#FFFFFF</color>
+    <color name="bpmail_text_secondary">#B9C4B9</color>
+    <color name="bpmail_text_muted">#879287</color>
+
+    <!-- Borders -->
+    <color name="bpmail_outline">#5B665B</color>
+    <color name="bpmail_outline_variant">#2B332B</color>
+
+    <!-- Semantic -->
+    <color name="bpmail_error">#FF6B6B</color>
+    <color name="bpmail_error_container">#4A1111</color>
+
+    <color name="bpmail_info">#71C4FF</color>
+    <color name="bpmail_warning">#FFD166</color>
+
 </resources>

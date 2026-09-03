@@ -10,22 +10,8 @@
         <!-- Legacy styles -->
         <item name="preferenceTheme">@style/PreferenceThemeOverlay</item>
 
-        <item name="iconStarColor">#fbbc04</item>
-
-        <item name="textColorPrimaryRecipientDropdown">@android:color/primary_text_light</item>
-        <item name="textColorSecondaryRecipientDropdown">@android:color/secondary_text_light</item>
-
-        <item name="messageListSwipeSelectColor">@color/material_blue_600</item>
-        <item name="messageListSwipeToggleReadColor">@color/material_blue_600</item>
-        <item name="messageListSwipeToggleStarColor">@color/material_orange_600</item>
-        <item name="messageListSwipeArchiveColor">@color/material_green_600</item>
-        <item name="messageListSwipeDeleteColor">@color/material_red_600</item>
-        <item name="messageListSwipeSpamColor">@color/material_red_700</item>
-        <item name="messageListSwipeMoveColor">@color/material_purple_500</item>
-
         <item name="contactPictureFallbackDefaultBackgroundColor">#ffababab</item>
         <item name="contactPictureFallbackBackgroundColors">@array/contact_picture_fallback_background_colors_light</item>
-        <item name="contactTokenBackgroundColor">#ccc</item>
         <item name="tintColorBulletPointPositive">#77aa22</item>
         <item name="tintColorBulletPointNegative">#dd2222</item>
         <item name="tintColorBulletPointNeutral">#888</item>
@@ -37,6 +23,108 @@
         <item name="openpgp_blue">#336699</item>
         <item name="openpgp_grey">#bbb</item>
         <item name="openpgp_dark_grey">#888</item>
+
+        <!-- ==================================================
+             BPMail v0.5 Global Visual Identity
+             ================================================== -->
+
+        <item name="colorPrimary">@color/bpmail_neon_green</item>
+        <item name="colorOnPrimary">@color/bpmail_black</item>
+
+        <item name="colorPrimaryContainer">@color/bpmail_neon_green_container</item>
+        <item name="colorOnPrimaryContainer">@color/bpmail_white</item>
+
+        <item name="colorSecondary">@color/bpmail_white</item>
+        <item name="colorOnSecondary">@color/bpmail_black</item>
+
+        <item name="colorSecondaryContainer">@color/bpmail_surface_3</item>
+        <item name="colorOnSecondaryContainer">@color/bpmail_white</item>
+
+        <item name="colorTertiary">@color/bpmail_text_secondary</item>
+        <item name="colorOnTertiary">@color/bpmail_black</item>
+
+        <item name="colorTertiaryContainer">@color/bpmail_surface_4</item>
+        <item name="colorOnTertiaryContainer">@color/bpmail_white</item>
+
+        <item name="colorError">@color/bpmail_error</item>
+        <item name="colorOnError">@color/bpmail_black</item>
+
+        <item name="colorErrorContainer">@color/bpmail_error_container</item>
+        <item name="colorOnErrorContainer">@color/bpmail_white</item>
+
+        <!-- pure-black surface hierarchy -->
+        <item name="colorSurfaceDim">@color/bpmail_black</item>
+        <item name="colorSurface">@color/bpmail_black</item>
+        <item name="colorSurfaceBright">@color/bpmail_surface_4</item>
+
+        <item name="colorOnSurface">@color/bpmail_white</item>
+        <item name="colorOnSurfaceVariant">@color/bpmail_text_secondary</item>
+
+        <item name="colorSurfaceContainerLowest">@color/bpmail_black</item>
+        <item name="colorSurfaceContainerLow">@color/bpmail_surface_1</item>
+        <item name="colorSurfaceContainer">@color/bpmail_surface_2</item>
+        <item name="colorSurfaceContainerHigh">@color/bpmail_surface_3</item>
+        <item name="colorSurfaceContainerHighest">@color/bpmail_surface_4</item>
+
+        <item name="colorSurfaceInverse">@color/bpmail_white</item>
+        <item name="colorOnSurfaceInverse">@color/bpmail_black</item>
+        <item name="colorPrimaryInverse">@color/bpmail_neon_green_dark</item>
+
+        <item name="colorOutline">@color/bpmail_outline</item>
+        <item name="colorOutlineVariant">@color/bpmail_outline_variant</item>
+
+        <!-- fixed Material colors -->
+        <item name="colorPrimaryFixed">@color/bpmail_neon_green</item>
+        <item name="colorOnPrimaryFixed">@color/bpmail_black</item>
+        <item name="colorPrimaryFixedDim">@color/bpmail_neon_green_pressed</item>
+        <item name="colorOnPrimaryFixedVariant">@color/bpmail_black</item>
+
+        <item name="colorSecondaryFixed">@color/bpmail_white</item>
+        <item name="colorOnSecondaryFixed">@color/bpmail_black</item>
+        <item name="colorSecondaryFixedDim">@color/bpmail_text_secondary</item>
+        <item name="colorOnSecondaryFixedVariant">@color/bpmail_black</item>
+
+        <item name="colorTertiaryFixed">@color/bpmail_text_secondary</item>
+        <item name="colorOnTertiaryFixed">@color/bpmail_black</item>
+        <item name="colorTertiaryFixedDim">@color/bpmail_text_muted</item>
+        <item name="colorOnTertiaryFixedVariant">@color/bpmail_black</item>
+
+        <!-- Android window -->
+        <item name="android:colorBackground">@color/bpmail_black</item>
+        <item name="colorOnBackground">@color/bpmail_white</item>
+        <item name="colorSurfaceVariant">@color/bpmail_surface_4</item>
+
+        <item name="android:windowBackground">@color/bpmail_black</item>
+        <item name="android:statusBarColor">@color/bpmail_black</item>
+        <item name="android:navigationBarColor">@color/bpmail_black</item>
+
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- controls / FAB / selections -->
+        <item name="colorAccent">@color/bpmail_neon_green</item>
+        <item name="colorControlActivated">@color/bpmail_neon_green</item>
+        <item name="colorControlHighlight">@color/bpmail_neon_green_translucent</item>
+
+        <!-- BPM logo -->
+        <item name="appLogo">@drawable/ic_launcher_bpmail</item>
+
+        <!-- message list -->
+        <item name="iconStarColor">@color/bpmail_neon_green</item>
+
+        <item name="textColorPrimaryRecipientDropdown">@color/bpmail_white</item>
+        <item name="textColorSecondaryRecipientDropdown">@color/bpmail_text_secondary</item>
+
+        <item name="contactTokenBackgroundColor">@color/bpmail_surface_4</item>
+
+        <!-- swipe semantics -->
+        <item name="messageListSwipeSelectColor">@color/bpmail_neon_green_dark</item>
+        <item name="messageListSwipeToggleReadColor">@color/bpmail_neon_green_dark</item>
+        <item name="messageListSwipeToggleStarColor">@color/bpmail_warning</item>
+        <item name="messageListSwipeArchiveColor">@color/bpmail_neon_green_dark</item>
+        <item name="messageListSwipeDeleteColor">@color/bpmail_error</item>
+        <item name="messageListSwipeSpamColor">@color/bpmail_error</item>
+        <item name="messageListSwipeMoveColor">@color/bpmail_neon_green_dark</item>
     </style>
 
     <style name="Theme.K9.Dark" parent="Theme2.K9.Dark">
@@ -46,21 +134,6 @@
 
         <!-- Legacy styles -->
         <item name="preferenceTheme">@style/PreferenceThemeOverlay</item>
-
-        <item name="iconStarColor">#fdd663</item>
-
-        <item name="textColorPrimaryRecipientDropdown">@android:color/primary_text_dark</item>
-        <item name="textColorSecondaryRecipientDropdown">@android:color/secondary_text_dark</item>
-
-        <item name="messageListSwipeSelectColor">@color/material_blue_700</item>
-        <item name="messageListSwipeToggleReadColor">@color/material_blue_700</item>
-        <item name="messageListSwipeToggleStarColor">@color/material_orange_700</item>
-        <item name="messageListSwipeArchiveColor">@color/material_green_700</item>
-        <item name="messageListSwipeDeleteColor">@color/material_red_700</item>
-        <item name="messageListSwipeSpamColor">@color/material_red_800</item>
-        <item name="messageListSwipeMoveColor">@color/material_purple_600</item>
-
-        <item name="contactTokenBackgroundColor">#313131</item>
         <item name="contactPictureFallbackDefaultBackgroundColor">#ff606060</item>
         <item name="contactPictureFallbackBackgroundColors">@array/contact_picture_fallback_background_colors_dark</item>
         <item name="tintColorBulletPointPositive">#77aa22</item>
@@ -74,9 +147,111 @@
         <item name="openpgp_blue">#6699cc</item>
         <item name="openpgp_grey">#888</item>
         <item name="openpgp_dark_grey">#bbb</item>
+
+        <!-- ==================================================
+             BPMail v0.5 Global Visual Identity
+             ================================================== -->
+
+        <item name="colorPrimary">@color/bpmail_neon_green</item>
+        <item name="colorOnPrimary">@color/bpmail_black</item>
+
+        <item name="colorPrimaryContainer">@color/bpmail_neon_green_container</item>
+        <item name="colorOnPrimaryContainer">@color/bpmail_white</item>
+
+        <item name="colorSecondary">@color/bpmail_white</item>
+        <item name="colorOnSecondary">@color/bpmail_black</item>
+
+        <item name="colorSecondaryContainer">@color/bpmail_surface_3</item>
+        <item name="colorOnSecondaryContainer">@color/bpmail_white</item>
+
+        <item name="colorTertiary">@color/bpmail_text_secondary</item>
+        <item name="colorOnTertiary">@color/bpmail_black</item>
+
+        <item name="colorTertiaryContainer">@color/bpmail_surface_4</item>
+        <item name="colorOnTertiaryContainer">@color/bpmail_white</item>
+
+        <item name="colorError">@color/bpmail_error</item>
+        <item name="colorOnError">@color/bpmail_black</item>
+
+        <item name="colorErrorContainer">@color/bpmail_error_container</item>
+        <item name="colorOnErrorContainer">@color/bpmail_white</item>
+
+        <!-- pure-black surface hierarchy -->
+        <item name="colorSurfaceDim">@color/bpmail_black</item>
+        <item name="colorSurface">@color/bpmail_black</item>
+        <item name="colorSurfaceBright">@color/bpmail_surface_4</item>
+
+        <item name="colorOnSurface">@color/bpmail_white</item>
+        <item name="colorOnSurfaceVariant">@color/bpmail_text_secondary</item>
+
+        <item name="colorSurfaceContainerLowest">@color/bpmail_black</item>
+        <item name="colorSurfaceContainerLow">@color/bpmail_surface_1</item>
+        <item name="colorSurfaceContainer">@color/bpmail_surface_2</item>
+        <item name="colorSurfaceContainerHigh">@color/bpmail_surface_3</item>
+        <item name="colorSurfaceContainerHighest">@color/bpmail_surface_4</item>
+
+        <item name="colorSurfaceInverse">@color/bpmail_white</item>
+        <item name="colorOnSurfaceInverse">@color/bpmail_black</item>
+        <item name="colorPrimaryInverse">@color/bpmail_neon_green_dark</item>
+
+        <item name="colorOutline">@color/bpmail_outline</item>
+        <item name="colorOutlineVariant">@color/bpmail_outline_variant</item>
+
+        <!-- fixed Material colors -->
+        <item name="colorPrimaryFixed">@color/bpmail_neon_green</item>
+        <item name="colorOnPrimaryFixed">@color/bpmail_black</item>
+        <item name="colorPrimaryFixedDim">@color/bpmail_neon_green_pressed</item>
+        <item name="colorOnPrimaryFixedVariant">@color/bpmail_black</item>
+
+        <item name="colorSecondaryFixed">@color/bpmail_white</item>
+        <item name="colorOnSecondaryFixed">@color/bpmail_black</item>
+        <item name="colorSecondaryFixedDim">@color/bpmail_text_secondary</item>
+        <item name="colorOnSecondaryFixedVariant">@color/bpmail_black</item>
+
+        <item name="colorTertiaryFixed">@color/bpmail_text_secondary</item>
+        <item name="colorOnTertiaryFixed">@color/bpmail_black</item>
+        <item name="colorTertiaryFixedDim">@color/bpmail_text_muted</item>
+        <item name="colorOnTertiaryFixedVariant">@color/bpmail_black</item>
+
+        <!-- Android window -->
+        <item name="android:colorBackground">@color/bpmail_black</item>
+        <item name="colorOnBackground">@color/bpmail_white</item>
+        <item name="colorSurfaceVariant">@color/bpmail_surface_4</item>
+
+        <item name="android:windowBackground">@color/bpmail_black</item>
+        <item name="android:statusBarColor">@color/bpmail_black</item>
+        <item name="android:navigationBarColor">@color/bpmail_black</item>
+
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- controls / FAB / selections -->
+        <item name="colorAccent">@color/bpmail_neon_green</item>
+        <item name="colorControlActivated">@color/bpmail_neon_green</item>
+        <item name="colorControlHighlight">@color/bpmail_neon_green_translucent</item>
+
+        <!-- BPM logo -->
+        <item name="appLogo">@drawable/ic_launcher_bpmail</item>
+
+        <!-- message list -->
+        <item name="iconStarColor">@color/bpmail_neon_green</item>
+
+        <item name="textColorPrimaryRecipientDropdown">@color/bpmail_white</item>
+        <item name="textColorSecondaryRecipientDropdown">@color/bpmail_text_secondary</item>
+
+        <item name="contactTokenBackgroundColor">@color/bpmail_surface_4</item>
+
+        <!-- swipe semantics -->
+        <item name="messageListSwipeSelectColor">@color/bpmail_neon_green_dark</item>
+        <item name="messageListSwipeToggleReadColor">@color/bpmail_neon_green_dark</item>
+        <item name="messageListSwipeToggleStarColor">@color/bpmail_warning</item>
+        <item name="messageListSwipeArchiveColor">@color/bpmail_neon_green_dark</item>
+        <item name="messageListSwipeDeleteColor">@color/bpmail_error</item>
+        <item name="messageListSwipeSpamColor">@color/bpmail_error</item>
+        <item name="messageListSwipeMoveColor">@color/bpmail_neon_green_dark</item>
     </style>
 
-    <style name="Theme.K9.Light.Dialog.Translucent" parent="Theme.Material3.Light.Dialog">
+    <style name="Theme.K9.Light.Dialog.Translucent" parent="Theme.Material3.Dark.Dialog">
         <item name="android:windowBackground">@android:color/transparent</item>
         <item name="android:colorBackgroundCacheHint">@null</item>
         <item name="android:windowIsTranslucent">true</item>

@@ -18,8 +18,8 @@ android {
         applicationId = "ba.bpm.bpmail"
         testApplicationId = "ba.bpm.bpmail.tests"
 
-        versionCode = 4
-        versionName = "0.4.0"
+        versionCode = 5
+        versionName = "0.5.0"
 
         buildConfigField("String", "CLIENT_INFO_APP_NAME", "\"BPMail\"")
     }
